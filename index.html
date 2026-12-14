@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="S.A.I.L.S Peshawar — Premier academy offering IELTS, CSS, English Language, E-Commerce and Spoken English courses. On-campus and online.">
+<meta name="keywords" content="IELTS Peshawar, CSS coaching Peshawar, English course Peshawar, E-Commerce Pakistan, SAILS Peshawar">
+<meta name="author" content="S.A.I.L.S Peshawar">
+<title>S.A.I.L.S Peshawar – Excellence | Growth | Vision</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#c0192c;--dark-red:#8f0f1f;--light-red:#fdecea;
+  --white:#fff;--gray:#f5f5f5;--text:#1a1a1a;--muted:#777;--border:#e8e8e8;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;min-width:320px;}
+
+/* PROGRESS BAR */
+#progress-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--red),#ff6b6b);z-index:9999;width:0%;transition:width 0.1s linear;box-shadow:0 0 8px rgba(192,25,44,0.5);}
+
+/* LOADER */
+#loader{position:fixed;inset:0;background:white;z-index:9998;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 0.4s ease;}
+#loader img{width:100px;height:100px;object-fit:contain;}
+#loader p{font-family:'Playfair Display',Georgia,serif;font-size:1rem;color:var(--red);margin-top:0.8rem;letter-spacing:3px;}
+.loader-bar{width:120px;height:3px;background:#f0e8e8;border-radius:3px;margin-top:1rem;overflow:hidden;}
+.loader-bar-fill{height:100%;background:var(--red);border-radius:3px;animation:loadFill 0.8s ease forwards;}
+@keyframes loadFill{from{width:0%}to{width:100%}}
+
+/* NAV */
+nav{position:fixed;top:3px;left:0;right:0;z-index:100;background:rgba(255,255,255,0.97);backdrop-filter:blur(16px);display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:70px;border-bottom:2px solid var(--red);box-shadow:0 2px 20px rgba(192,25,44,0.08);}
+.nav-logo-wrap{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0;}
+.nav-logo-img{height:44px;width:44px;object-fit:contain;}
+.nav-logo-text{font-family:'Playfair Display',Georgia,serif;font-size:1.25rem;color:var(--text);letter-spacing:1px;line-height:1.1;}
+.nav-logo-text small{display:block;font-size:0.5rem;font-family:'DM Sans',sans-serif;letter-spacing:2px;color:var(--red);font-weight:600;text-transform:uppercase;}
+.nav-links{display:flex;gap:1.5rem;list-style:none;align-items:center;}
+.nav-links a{color:var(--text);text-decoration:none;font-size:0.82rem;font-weight:500;transition:color 0.2s;position:relative;white-space:nowrap;}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:var(--red);transform:scaleX(0);transition:transform 0.2s;}
+.nav-links a:hover{color:var(--red);}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1);}
+.nav-links a.active{color:var(--red);}
+.nav-cta{background:var(--red)!important;color:white!important;padding:0.45rem 1.2rem;border-radius:6px;font-weight:600!important;}
+.nav-cta::after{display:none!important;}
+.nav-cta:hover{background:var(--dark-red)!important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px;flex-shrink:0;}
+.hamburger span{display:block;width:24px;height:2px;background:var(--text);border-radius:2px;transition:all 0.3s;}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.mobile-menu{display:none;position:fixed;top:73px;left:0;right:0;background:white;border-bottom:2px solid var(--red);padding:1rem 5%;z-index:99;box-shadow:0 8px 30px rgba(0,0,0,0.12);flex-direction:column;gap:0;max-height:calc(100vh - 73px);overflow-y:auto;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{color:var(--text);text-decoration:none;font-size:0.95rem;font-weight:500;padding:0.85rem 0;border-bottom:1px solid var(--border);transition:color 0.2s;display:block;}
+.mobile-menu a:last-child{border-bottom:none;}
+.mobile-menu a:hover{color:var(--red);}
+.mobile-menu a.m-cta{background:var(--red);color:white!important;text-align:center;padding:0.9rem;border-radius:8px;margin-top:0.5rem;font-weight:600;border-bottom:none;}
+
+/* HERO */
+#home{min-height:100vh;background:linear-gradient(135deg,var(--red) 0%,var(--dark-red) 55%,#6b0a17 100%);display:flex;align-items:center;padding:100px 5% 70px;position:relative;overflow:hidden;width:100%;}
+#home::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,0.025) 0px,rgba(255,255,255,0.025) 1px,transparent 1px,transparent 60px),repeating-linear-gradient(-45deg,rgba(255,255,255,0.025) 0px,rgba(255,255,255,0.025) 1px,transparent 1px,transparent 60px);pointer-events:none;}
+.hero-glow{position:absolute;top:-100px;right:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(255,255,255,0.07) 0%,transparent 65%);border-radius:50%;pointer-events:none;animation:glowPulse 4s ease-in-out infinite;}
+.hero-glow2{position:absolute;bottom:-80px;left:5%;width:350px;height:350px;background:radial-gradient(circle,rgba(255,255,255,0.05) 0%,transparent 65%);border-radius:50%;pointer-events:none;animation:glowPulse 4s ease-in-out infinite reverse;}
+@keyframes glowPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.1);opacity:0.7}}
+.hero-inner{display:flex;align-items:center;gap:4rem;max-width:1200px;width:100%;position:relative;z-index:1;margin:0 auto;}
+.hero-content{flex:1;min-width:0;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);color:rgba(255,255,255,0.95);padding:6px 14px;border-radius:50px;font-size:0.75rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:1.5rem;}
+.hero-badge::before{content:'';width:6px;height:6px;background:#ffb3bc;border-radius:50%;animation:badgeDot 1.5s ease-in-out infinite;flex-shrink:0;}
+@keyframes badgeDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(1.4)}}
+.hero-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2rem,4.5vw,3.8rem);color:white;line-height:1.15;margin-bottom:1.5rem;min-height:clamp(3rem,8vw,4.5rem);}
+.hero-title span{color:#ffcdd2;display:block;}
+.hero-desc{color:rgba(255,255,255,0.75);font-size:1rem;line-height:1.8;margin-bottom:2rem;max-width:500px;}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;}
+.btn-primary{background:white;color:var(--red);padding:0.8rem 1.8rem;border-radius:8px;font-weight:700;font-size:0.9rem;text-decoration:none;transition:all 0.25s;box-shadow:0 4px 20px rgba(0,0,0,0.15);display:inline-block;}
+.btn-primary:hover{background:#fff5f5;transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,0.2);}
+.btn-outline{border:1.5px solid rgba(255,255,255,0.45);color:white;padding:0.8rem 1.8rem;border-radius:8px;font-weight:500;font-size:0.9rem;text-decoration:none;transition:all 0.25s;display:inline-block;}
+.btn-outline:hover{border-color:white;background:rgba(255,255,255,0.1);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:2rem;margin-top:2.5rem;flex-wrap:wrap;}
+.stat-num{font-family:'Playfair Display',Georgia,serif;font-size:2rem;color:white;font-weight:700;line-height:1;}
+.stat-label{color:rgba(255,255,255,0.55);font-size:0.78rem;margin-top:4px;}
+.hero-logo-side{flex-shrink:0;display:flex;align-items:center;justify-content:center;}
+.hero-logo-side img{width:260px;height:260px;object-fit:contain;animation:logoFloat 4s ease-in-out infinite;filter:drop-shadow(0 10px 30px rgba(0,0,0,0.3));}
+@keyframes logoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* STICKY BAR */
+#sticky-bar{position:fixed;bottom:0;left:0;right:0;z-index:190;background:rgba(26,3,5,0.97);backdrop-filter:blur(10px);padding:0.8rem 5%;display:flex;align-items:center;justify-content:space-between;gap:1rem;transform:translateY(100%);transition:transform 0.4s ease;border-top:2px solid var(--red);box-shadow:0 -4px 30px rgba(192,25,44,0.2);}
+#sticky-bar.visible{transform:translateY(0);}
+.sticky-text{color:white;font-size:0.88rem;flex:1;min-width:0;}
+.sticky-text strong{color:#ffcdd2;font-family:'Playfair Display',Georgia,serif;}
+.sticky-btn{background:var(--red);color:white;padding:0.6rem 1.5rem;border-radius:6px;font-weight:700;font-size:0.88rem;text-decoration:none;white-space:nowrap;flex-shrink:0;transition:background 0.2s;}
+.sticky-btn:hover{background:#e01f35;}
+
+/* SECTIONS */
+section{padding:80px 5%;}
+.section-center{text-align:center;margin-bottom:3rem;}
+.section-center .section-sub{margin:0 auto;}
+.section-tag{display:inline-block;background:var(--light-red);color:var(--red);font-size:0.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:5px 12px;border-radius:4px;margin-bottom:0.8rem;}
+.section-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.7rem,3vw,2.5rem);color:var(--text);line-height:1.25;margin-bottom:0.8rem;}
+.section-title span{color:var(--red);}
+.section-sub{color:var(--muted);font-size:0.95rem;line-height:1.75;max-width:560px;}
+
+/* REVEAL ANIMATIONS */
+.reveal,.reveal-left,.reveal-right{opacity:0;transition:opacity 0.6s ease,transform 0.6s ease;}
+.reveal{transform:translateY(30px);}
+.reveal-left{transform:translateX(-30px);}
+.reveal-right{transform:translateX(30px);}
+.reveal.visible,.reveal-left.visible,.reveal-right.visible{opacity:1;transform:none;}
+
+/* COURSES */
+#courses{background:var(--gray);}
+.courses-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;max-width:1200px;margin:0 auto;}
+.course-card{background:white;border-radius:14px;overflow:hidden;border:1px solid var(--border);transition:transform 0.3s,box-shadow 0.3s;}
+.course-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(192,25,44,0.12);}
+.course-top{padding:1.8rem 1.6rem 1.4rem;background:linear-gradient(135deg,var(--red),var(--dark-red));position:relative;overflow:hidden;}
+.course-top::after{content:'';position:absolute;bottom:-20px;right:-20px;width:90px;height:90px;background:rgba(255,255,255,0.06);border-radius:50%;}
+.course-icon{font-size:2rem;margin-bottom:0.7rem;display:block;transition:transform 0.3s;}
+.course-card:hover .course-icon{transform:scale(1.15) rotate(-5deg);}
+.course-title{font-family:'Playfair Display',Georgia,serif;font-size:1.2rem;color:white;font-weight:600;position:relative;z-index:1;}
+.course-body{padding:1.4rem 1.6rem 1.6rem;}
+.course-desc{color:var(--muted);font-size:0.88rem;line-height:1.7;margin-bottom:1rem;}
+.course-features{list-style:none;margin-bottom:1.3rem;}
+.course-features li{font-size:0.83rem;color:var(--text);padding:4px 0;display:flex;align-items:center;gap:8px;}
+.course-features li::before{content:'✓';color:var(--red);font-weight:700;font-size:0.75rem;background:var(--light-red);width:18px;height:18px;min-width:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+.course-footer{display:flex;align-items:center;justify-content:space-between;padding-top:1rem;border-top:1px solid var(--gray);gap:0.5rem;}
+.course-mode{font-size:0.76rem;color:var(--muted);font-weight:500;line-height:1.4;}
+.btn-enroll{background:var(--red);color:white;padding:0.45rem 1.1rem;border-radius:6px;font-size:0.82rem;font-weight:600;text-decoration:none;transition:background 0.2s;white-space:nowrap;}
+.btn-enroll:hover{background:var(--dark-red);}
+
+/* RESULTS */
+#results{background:white;}
+.results-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;max-width:1100px;margin:0 auto;}
+.result-card{background:var(--gray);border-radius:12px;padding:1.5rem 1rem;text-align:center;border:1px solid var(--border);transition:transform 0.3s,box-shadow 0.3s,border-color 0.3s;position:relative;overflow:hidden;}
+.result-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--red),#ff6b6b);transform:scaleX(0);transition:transform 0.3s;transform-origin:left;}
+.result-card:hover{transform:translateY(-4px);box-shadow:0 12px 35px rgba(192,25,44,0.1);border-color:rgba(192,25,44,0.2);}
+.result-card:hover::after{transform:scaleX(1);}
+.result-avatar{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--dark-red));display:flex;align-items:center;justify-content:center;margin:0 auto 0.8rem;font-size:1.4rem;box-shadow:0 4px 14px rgba(192,25,44,0.25);}
+.result-name{font-weight:700;color:var(--text);font-size:0.95rem;margin-bottom:3px;}
+.result-course{font-size:0.75rem;color:var(--red);font-weight:600;margin-bottom:0.5rem;}
+.result-score{font-family:'Playfair Display',Georgia,serif;font-size:2rem;color:var(--red);font-weight:700;line-height:1;}
+.result-label{font-size:0.72rem;color:var(--muted);margin-top:3px;}
+
+/* WHY */
+#why{background:var(--gray);}
+.why-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:4rem;max-width:1100px;margin:0 auto;align-items:center;}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.why-card{background:white;padding:1.3rem;border-radius:12px;border:1px solid var(--border);transition:transform 0.3s,box-shadow 0.3s;position:relative;overflow:hidden;}
+.why-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:var(--red);transition:height 0.3s;}
+.why-card:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(192,25,44,0.1);border-color:rgba(192,25,44,0.2);}
+.why-card:hover::before{height:100%;}
+.why-icon{font-size:1.8rem;margin-bottom:0.6rem;}
+.why-title{font-weight:700;color:var(--text);font-size:0.9rem;margin-bottom:3px;}
+.why-desc{font-size:0.8rem;color:var(--muted);line-height:1.5;}
+.compare-table{width:100%;border-collapse:collapse;font-size:0.86rem;border-radius:10px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.07);}
+.compare-table th{padding:0.85rem 1rem;text-align:left;background:var(--red);color:white;}
+.compare-table td{padding:0.7rem 1rem;border-bottom:1px solid var(--border);background:white;transition:background 0.2s;}
+.compare-table tr:last-child td{border-bottom:none;}
+.compare-table tr:hover td{background:#fff5f5;}
+.check{color:var(--red);font-weight:700;} .cross{color:#bbb;}
+
+/* TESTIMONIALS */
+#testimonials{background:white;}
+.test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;max-width:1200px;margin:0 auto;}
+.test-card{background:var(--gray);border-radius:14px;padding:1.8rem;border:1px solid var(--border);position:relative;transition:transform 0.3s,box-shadow 0.3s;overflow:hidden;}
+.test-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--red),#ff6b6b);transform:scaleX(0);transition:transform 0.35s;transform-origin:left;}
+.test-card:hover{transform:translateY(-4px);box-shadow:0 12px 35px rgba(192,25,44,0.1);}
+.test-card:hover::before{transform:scaleX(1);}
+.test-quote{font-size:3.5rem;color:var(--red);opacity:0.15;position:absolute;top:0.5rem;right:1.2rem;font-family:'Playfair Display',Georgia,serif;line-height:1;pointer-events:none;}
+.test-stars{color:#f59e0b;font-size:0.88rem;margin-bottom:0.8rem;letter-spacing:2px;}
+.test-text{font-size:0.9rem;color:var(--text);line-height:1.8;margin-bottom:1.3rem;font-style:italic;}
+.test-author{display:flex;align-items:center;gap:10px;}
+.test-avatar{width:44px;height:44px;min-width:44px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--dark-red));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:1rem;box-shadow:0 3px 10px rgba(192,25,44,0.25);}
+.test-name{font-weight:700;color:var(--text);font-size:0.88rem;}
+.test-role{font-size:0.75rem;color:var(--red);font-weight:600;}
+
+/* LEADERSHIP */
+#team{background:var(--gray);}
+.leader-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.8rem;max-width:1100px;margin:0 auto;}
+.leader-card{background:white;border-radius:16px;overflow:hidden;border:1px solid var(--border);transition:transform 0.3s,box-shadow 0.3s,border-color 0.3s;}
+.leader-card:hover{transform:translateY(-5px);box-shadow:0 18px 45px rgba(192,25,44,0.12);border-color:rgba(192,25,44,0.2);}
+.leader-top{background:linear-gradient(135deg,var(--red),var(--dark-red));padding:1.8rem 1.8rem 1.4rem;position:relative;overflow:hidden;}
+.leader-top::before{content:'';position:absolute;top:-25px;right:-25px;width:110px;height:110px;background:rgba(255,255,255,0.07);border-radius:50%;}
+.leader-top::after{content:'';position:absolute;bottom:-15px;left:-15px;width:70px;height:70px;background:rgba(255,255,255,0.05);border-radius:50%;}
+.leader-icon{width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,0.15);border:2px solid rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-size:1.8rem;margin-bottom:1rem;position:relative;z-index:1;transition:transform 0.3s;}
+.leader-card:hover .leader-icon{transform:scale(1.08);}
+.leader-role-tag{display:inline-block;background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.3);color:rgba(255,255,255,0.95);font-size:0.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:3px 10px;border-radius:50px;margin-bottom:0.6rem;position:relative;z-index:1;}
+.leader-name{font-family:'Playfair Display',Georgia,serif;font-size:1.3rem;color:white;font-weight:700;position:relative;z-index:1;line-height:1.2;}
+.leader-body{padding:1.6rem 1.8rem 1.8rem;}
+.leader-divider{width:36px;height:3px;background:var(--red);border-radius:2px;margin-bottom:1rem;transition:width 0.3s;}
+.leader-card:hover .leader-divider{width:60px;}
+.leader-bio{font-size:0.86rem;color:var(--muted);line-height:1.85;}
+
+/* ABOUT */
+#about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;max-width:1200px;margin:0 auto;}
+.about-card{background:linear-gradient(135deg,var(--red),var(--dark-red));border-radius:18px;padding:2.5rem;color:white;position:relative;overflow:hidden;}
+.about-card::before{content:'';position:absolute;top:-40px;right:-40px;width:160px;height:160px;background:rgba(255,255,255,0.07);border-radius:50%;}
+.about-card::after{content:'';position:absolute;bottom:-25px;left:-25px;width:110px;height:110px;background:rgba(255,255,255,0.04);border-radius:50%;}
+.about-card-title{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;margin-bottom:0.9rem;position:relative;}
+.about-card p{font-size:0.88rem;line-height:1.85;color:rgba(255,255,255,0.82);position:relative;}
+.about-badges{display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:1.3rem;position:relative;}
+.about-badge{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);padding:5px 12px;border-radius:50px;font-size:0.78rem;color:rgba(255,255,255,0.9);}
+.about-float{position:absolute;bottom:-18px;right:-18px;background:white;border-radius:12px;padding:0.9rem 1.3rem;box-shadow:0 10px 35px rgba(0,0,0,0.12);display:flex;align-items:center;gap:8px;}
+.about-float-num{font-family:'Playfair Display',Georgia,serif;font-size:1.7rem;color:var(--red);font-weight:700;}
+.about-float-label{font-size:0.72rem;color:var(--muted);line-height:1.3;}
+.about-visual{position:relative;}
+.about-content .section-sub{margin-bottom:1.8rem;}
+.about-points{list-style:none;display:flex;flex-direction:column;gap:0.9rem;}
+.about-point{display:flex;gap:0.9rem;align-items:flex-start;padding:0.9rem 1rem;background:var(--gray);border-radius:10px;border-left:3px solid var(--red);transition:all 0.25s;}
+.about-point:hover{background:#fff0f1;transform:translateX(4px);}
+.point-icon{font-size:1.2rem;flex-shrink:0;margin-top:2px;}
+.point-title{font-weight:600;color:var(--text);font-size:0.92rem;margin-bottom:2px;}
+.point-desc{color:var(--muted);font-size:0.82rem;line-height:1.5;}
+
+/* FAQ */
+#faq{background:white;}
+.faq-wrapper{max-width:780px;margin:0 auto;}
+.faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:0.8rem;overflow:hidden;transition:border-color 0.3s,box-shadow 0.3s;}
+.faq-item.open{border-color:var(--red);box-shadow:0 4px 18px rgba(192,25,44,0.08);}
+.faq-q{padding:1.1rem 1.4rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:0.92rem;background:white;user-select:none;gap:1rem;}
+.faq-q:hover{background:#fff5f5;}
+.faq-arrow{color:var(--red);font-size:1rem;transition:transform 0.3s;flex-shrink:0;}
+.faq-item.open .faq-arrow{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 1.4rem 1.1rem;color:var(--muted);font-size:0.88rem;line-height:1.8;}
+.faq-item.open .faq-a{display:block;}
+
+/* CONTACT */
+#contact{background:var(--gray);}
+.contact-wrapper{display:grid;grid-template-columns:1fr 1.4fr;gap:3.5rem;max-width:1100px;margin:0 auto;align-items:start;}
+.contact-info .section-sub{margin-bottom:1.8rem;}
+.contact-details{display:flex;flex-direction:column;gap:1rem;margin-bottom:1.5rem;}
+.contact-item{display:flex;align-items:center;gap:0.9rem;padding:0.9rem 1.1rem;background:white;border-radius:10px;border:1px solid var(--border);transition:all 0.25s;}
+.contact-item:hover{border-color:var(--red);box-shadow:0 4px 14px rgba(192,25,44,0.08);transform:translateX(3px);}
+.contact-icon{width:40px;height:40px;min-width:40px;background:var(--light-red);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;transition:background 0.2s;}
+.contact-item:hover .contact-icon{background:var(--red);}
+.contact-item-label{font-size:0.72rem;color:var(--muted);}
+.contact-item-val{font-weight:600;color:var(--text);font-size:0.88rem;word-break:break-word;}
+.map-embed{border-radius:12px;overflow:hidden;border:1px solid var(--border);}
+.map-embed iframe{width:100%;height:200px;border:none;display:block;}
+.enrollment-form{background:white;border-radius:18px;padding:2.2rem;border:1px solid var(--border);box-shadow:0 8px 40px rgba(0,0,0,0.06);}
+.form-title{font-family:'Playfair Display',Georgia,serif;font-size:1.3rem;color:var(--text);margin-bottom:0.3rem;}
+.form-subtitle{color:var(--muted);font-size:0.85rem;margin-bottom:1.8rem;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:0.9rem;}
+.form-group{display:flex;flex-direction:column;gap:5px;margin-bottom:1rem;}
+.form-group label{font-size:0.8rem;font-weight:600;color:var(--text);}
+.form-group input,.form-group select,.form-group textarea{padding:0.7rem 0.9rem;border:1.5px solid var(--border);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.88rem;color:var(--text);outline:none;transition:border-color 0.2s,box-shadow 0.2s;background:white;width:100%;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(192,25,44,0.07);}
+.form-group textarea{resize:vertical;min-height:90px;}
+.btn-submit{width:100%;background:linear-gradient(135deg,var(--red),var(--dark-red));color:white;border:none;padding:0.9rem;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.95rem;font-weight:600;cursor:pointer;transition:all 0.25s;margin-top:0.4rem;box-shadow:0 4px 18px rgba(192,25,44,0.3);}
+.btn-submit:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(192,25,44,0.4);}
+.btn-submit:disabled{opacity:0.7;cursor:not-allowed;transform:none;}
+.success-msg{display:none;background:#e6f4ea;color:#1e6b2e;border:1px solid #a3d9af;padding:0.9rem;border-radius:8px;font-size:0.88rem;font-weight:500;margin-top:0.9rem;text-align:center;}
+
+/* FOOTER */
+footer{background:#1a0305;color:rgba(255,255,255,0.6);padding:3rem 5% 5rem;}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2.5rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:1.8rem;}
+.footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:0.9rem;}
+.footer-logo{height:46px;width:46px;object-fit:contain;}
+.footer-brand-name{font-family:'Playfair Display',Georgia,serif;font-size:1.2rem;color:white;}
+.footer-brand-name small{display:block;font-size:0.55rem;font-family:'DM Sans',sans-serif;letter-spacing:2px;color:#ff8a99;text-transform:uppercase;}
+.footer-brand-desc{font-size:0.83rem;line-height:1.75;}
+.footer-col-title{color:white;font-weight:600;font-size:0.88rem;margin-bottom:1rem;}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:0.5rem;}
+.footer-links a{color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.83rem;transition:color 0.2s;}
+.footer-links a:hover{color:#ff8a99;}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;flex-wrap:wrap;gap:0.5rem;}
+
+/* WHATSAPP */
+.wa-btn{position:fixed;bottom:80px;right:22px;z-index:200;background:#25d366;border-radius:50%;width:54px;height:54px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(37,211,102,0.4);text-decoration:none;transition:all 0.3s;animation:waBounce 2.5s ease-in-out infinite;}
+.wa-btn:hover{background:#20ba5a;transform:scale(1.1);box-shadow:0 8px 28px rgba(37,211,102,0.6);}
+.wa-btn svg{width:28px;height:28px;fill:white;}
+.wa-tooltip{position:absolute;right:64px;background:#111;color:white;padding:5px 10px;border-radius:6px;font-size:0.75rem;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity 0.2s;}
+.wa-btn:hover .wa-tooltip{opacity:1;}
+@keyframes waBounce{0%,100%{box-shadow:0 4px 18px rgba(37,211,102,0.4)}50%{box-shadow:0 8px 30px rgba(37,211,102,0.65)}}
+
+/* BACK TO TOP */
+#back-top{position:fixed;bottom:80px;left:22px;z-index:200;background:var(--red);color:white;border:none;width:44px;height:44px;border-radius:50%;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(192,25,44,0.35);transition:all 0.3s;opacity:0;transform:translateY(20px);pointer-events:none;}
+#back-top.visible{opacity:1;transform:translateY(0);pointer-events:auto;}
+#back-top:hover{background:var(--dark-red);transform:translateY(-2px);}
+
+/* TABLET */
+@media(max-width:960px){
+  .hero-inner{flex-direction:column-reverse;gap:2rem;text-align:center;align-items:center;}
+  .hero-logo-side{width:100%;}
+  .hero-logo-side img{width:190px;height:190px;margin:0 auto;display:block;}
+  .hero-badge{margin:0 auto 1.5rem;}
+  .hero-btns{justify-content:center;}
+  .hero-stats{justify-content:center;}
+  .hero-desc{margin:0 auto 2rem;}
+  #about-wrap{grid-template-columns:1fr;gap:2.5rem;}
+  .about-float{display:none;}
+  .contact-wrapper{grid-template-columns:1fr;gap:2.5rem;}
+  .why-wrapper{grid-template-columns:1fr;gap:2.5rem;}
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .form-row{grid-template-columns:1fr;}
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  nav{padding:0 4%;height:65px;}
+  .nav-logo-text{font-size:1.1rem;}
+  .nav-logo-img{height:38px;width:38px;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+  .mobile-menu{top:68px;}
+  #home{padding:88px 4% 60px;}
+  .hero-logo-side img{width:160px;height:160px;}
+  .hero-title{font-size:clamp(1.8rem,7vw,2.5rem);}
+  section{padding:60px 4%;}
+  .courses-grid{grid-template-columns:1fr;}
+  .results-grid{grid-template-columns:1fr 1fr;}
+  .test-grid{grid-template-columns:1fr;}
+  .leader-grid{grid-template-columns:1fr;}
+  .why-grid{grid-template-columns:1fr 1fr;}
+  .footer-top{grid-template-columns:1fr;gap:1.8rem;}
+  footer{padding:2.5rem 4% 5rem;}
+  .sticky-text{display:none;}
+  .wa-btn{bottom:75px;right:16px;width:50px;height:50px;}
+  #back-top{bottom:75px;left:16px;width:40px;height:40px;font-size:1rem;}
+  .enrollment-form{padding:1.5rem;}
+  .compare-table{font-size:0.78rem;}
+  .compare-table th,.compare-table td{padding:0.6rem 0.7rem;}
+}
+@media(max-width:380px){
+  .results-grid{grid-template-columns:1fr;}
+  .why-grid{grid-template-columns:1fr;}
+  .hero-btns{flex-direction:column;align-items:center;}
+  .btn-primary,.btn-outline{width:100%;text-align:center;}
+}
+</style>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<div id="loader">
+  <img src="data:image/jpeg;base64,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" alt="S.A.I.L.S">
+  <p>S.A.I.L.S</p>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<nav>
+  <a class="nav-logo-wrap" href="#home">
+    <img class="nav-logo-img" src="data:image/jpeg;base64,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" alt="S.A.I.L.S Logo">
+    <div class="nav-logo-text">S.A.I.L.S<small>Excellence | Growth | Vision</small></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#results">Results</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#team">Leadership</a></li>
+    <li><a href="#about-section">About</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact" class="nav-cta">Enroll Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMenu()">Home</a>
+  <a href="#courses" onclick="closeMenu()">Courses</a>
+  <a href="#results" onclick="closeMenu()">Results</a>
+  <a href="#testimonials" onclick="closeMenu()">Reviews</a>
+  <a href="#team" onclick="closeMenu()">Leadership</a>
+  <a href="#about-section" onclick="closeMenu()">About Us</a>
+  <a href="#faq" onclick="closeMenu()">FAQ</a>
+  <a href="#contact" class="m-cta" onclick="closeMenu()">Enroll Now</a>
+</div>
+
+<section id="home">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">Peshawar's Premier Academy</div>
+      <h1 class="hero-title"><span id="typed-line"></span><span id="typed-sub" style="color:#ffcdd2;display:block;"></span></h1>
+      <p class="hero-desc">From IELTS preparation to CSS exam coaching, language courses to e-commerce training — S.A.I.L.S equips you with the skills to succeed in a competitive world.</p>
+      <div class="hero-btns">
+        <a href="#courses" class="btn-primary">Explore Courses</a>
+        <a href="#contact" class="btn-outline">Enroll Today</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num" id="stat1">500+</div><div class="stat-label">Students Enrolled</div></div>
+        <div class="stat"><div class="stat-num" id="stat2">10+</div><div class="stat-label">Expert Instructors</div></div>
+        <div class="stat"><div class="stat-num" id="stat3">95%</div><div class="stat-label">Success Rate</div></div>
+      </div>
+    </div>
+    <div class="hero-logo-side">
+      <img src="data:image/jpeg;base64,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" alt="S.A.I.L.S Crest">
+    </div>
+  </div>
+</section>
+
+<div id="sticky-bar">
+  <div class="sticky-text">🎓 <strong>Ready to transform your future?</strong> New batches starting soon — limited seats!</div>
+  <a href="#contact" class="sticky-btn">Enroll Now →</a>
+</div>
+
+<section id="courses">
+  <div class="section-center reveal">
+    <div class="section-tag">Our Programs</div>
+    <h2 class="section-title">Courses Designed for <span>Real Success</span></h2>
+    <p class="section-sub">Available on-campus and online. Taught by certified professionals with proven track records.</p>
+  </div>
+  <div class="courses-grid">
+    <div class="course-card reveal"><div class="course-top"><span class="course-icon">🎓</span><div class="course-title">IELTS Preparation</div></div><div class="course-body"><p class="course-desc">Comprehensive training covering all four modules for consistent band score improvement.</p><ul class="course-features"><li>Full mock tests & practice papers</li><li>One-on-one speaking sessions</li><li>Band score improvement strategies</li><li>Academic & General Training tracks</li></ul><div class="course-footer"><span class="course-mode">🏫 On-Campus &amp; 💻 Online</span><a href="#contact" class="btn-enroll">Enroll</a></div></div></div>
+    <div class="course-card reveal"><div class="course-top"><span class="course-icon">📘</span><div class="course-title">CSS Exam Preparation</div></div><div class="course-body"><p class="course-desc">Structured preparation for Pakistan's Central Superior Services exam with expert faculty.</p><ul class="course-features"><li>Subject-wise coaching & notes</li><li>Past paper analysis</li><li>Essay & current affairs workshops</li><li>Personality test preparation</li></ul><div class="course-footer"><span class="course-mode">🏫 On-Campus &amp; 💻 Online</span><a href="#contact" class="btn-enroll">Enroll</a></div></div></div>
+    <div class="course-card reveal"><div class="course-top"><span class="course-icon">🌐</span><div class="course-title">English Language Course</div></div><div class="course-body"><p class="course-desc">Build fluency and confidence in spoken and written English for professional and academic use.</p><ul class="course-features"><li>Beginner to advanced levels</li><li>Spoken English practice sessions</li><li>Grammar & vocabulary building</li><li>Business English module</li></ul><div class="course-footer"><span class="course-mode">🏫 On-Campus &amp; 💻 Online</span><a href="#contact" class="btn-enroll">Enroll</a></div></div></div>
+    <div class="course-card reveal"><div class="course-top"><span class="course-icon">🛒</span><div class="course-title">E-Commerce Course</div></div><div class="course-body"><p class="course-desc">Learn to build and grow a successful online business from scratch using modern platforms.</p><ul class="course-features"><li>Shopify, Amazon & Daraz setup</li><li>Product research & sourcing</li><li>Digital marketing & ads</li><li>Order management & scaling</li></ul><div class="course-footer"><span class="course-mode">🏫 On-Campus &amp; 💻 Online</span><a href="#contact" class="btn-enroll">Enroll</a></div></div></div>
+    <div class="course-card reveal"><div class="course-top"><span class="course-icon">🗣️</span><div class="course-title">Spoken English</div></div><div class="course-body"><p class="course-desc">Build everyday spoken English confidence for jobs, interviews and daily professional communication.</p><ul class="course-features"><li>Daily conversation practice</li><li>Confidence building sessions</li><li>Public speaking exercises</li><li>Small group batches</li></ul><div class="course-footer"><span class="course-mode">🏫 On-Campus &amp; 💻 Online</span><a href="#contact" class="btn-enroll">Enroll</a></div></div></div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="section-center reveal">
+    <div class="section-tag">Student Achievements</div>
+    <h2 class="section-title">Our Students' <span>Outstanding Results</span></h2>
+    <p class="section-sub">Real results from real students — their success is our greatest pride.</p>
+  </div>
+  <div class="results-grid">
+    <div class="result-card reveal"><div class="result-avatar">👨‍🎓</div><div class="result-name">Ahmed Raza</div><div class="result-course">IELTS</div><div class="result-score">8.0</div><div class="result-label">Band Score</div></div>
+    <div class="result-card reveal"><div class="result-avatar">👩‍🎓</div><div class="result-name">Fatima Noor</div><div class="result-course">IELTS</div><div class="result-score">7.5</div><div class="result-label">Band Score</div></div>
+    <div class="result-card reveal"><div class="result-avatar">👨‍🎓</div><div class="result-name">Bilal Hussain</div><div class="result-course">IELTS</div><div class="result-score">7.0</div><div class="result-label">Band Score</div></div>
+    <div class="result-card reveal"><div class="result-avatar">👩‍💼</div><div class="result-name">Hina Malik</div><div class="result-course">E-Commerce</div><div class="result-score">2L+</div><div class="result-label">PKR Monthly Revenue</div></div>
+    <div class="result-card reveal"><div class="result-avatar">👨‍🎓</div><div class="result-name">Zaid Khan</div><div class="result-course">IELTS</div><div class="result-score">7.5</div><div class="result-label">Band Score</div></div>
+    <div class="result-card reveal"><div class="result-avatar">👩‍🎓</div><div class="result-name">Maryam Shah</div><div class="result-course">IELTS</div><div class="result-score">6.5</div><div class="result-label">Band Score</div></div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="why-wrapper">
+    <div class="reveal-left">
+      <div class="section-tag">Why S.A.I.L.S?</div>
+      <h2 class="section-title">Why Choose <span>S.A.I.L.S</span> Over Others?</h2>
+      <p class="section-sub" style="margin-bottom:1.8rem">See how we compare to other academies in Peshawar.</p>
+      <table class="compare-table">
+        <tr><th>Feature</th><th>S.A.I.L.S</th><th>Others</th></tr>
+        <tr><td>Certified Instructors</td><td class="check">✓</td><td class="cross">✗</td></tr>
+        <tr><td>Small Batch Sizes</td><td class="check">✓</td><td class="cross">✗</td></tr>
+        <tr><td>Weekly Mock Tests</td><td class="check">✓</td><td class="cross">✗</td></tr>
+        <tr><td>Online & On-Campus</td><td class="check">✓</td><td class="cross">Partial</td></tr>
+        <tr><td>Result Tracking</td><td class="check">✓</td><td class="cross">✗</td></tr>
+        <tr><td>Post-Course Support</td><td class="check">✓</td><td class="cross">✗</td></tr>
+      </table>
+    </div>
+    <div class="why-grid reveal-right">
+      <div class="why-card"><div class="why-icon">🏅</div><div class="why-title">Certified Faculty</div><div class="why-desc">Degree holders certified in their fields.</div></div>
+      <div class="why-card"><div class="why-icon">👥</div><div class="why-title">Small Batches</div><div class="why-desc">Max 15 students for personal attention.</div></div>
+      <div class="why-card"><div class="why-icon">🏫</div><div class="why-title">On-Campus & Online</div><div class="why-desc">Flexible — attend in-person or remotely.</div></div>
+      <div class="why-card"><div class="why-icon">🕐</div><div class="why-title">Flexible Timings</div><div class="why-desc">Morning, afternoon & evening batches.</div></div>
+      <div class="why-card"><div class="why-icon">💰</div><div class="why-title">Affordable Fees</div><div class="why-desc">Quality education at accessible prices.</div></div>
+      <div class="why-card"><div class="why-icon">🤝</div><div class="why-title">Lifetime Support</div><div class="why-desc">Free alumni guidance after graduation.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="section-center reveal">
+    <div class="section-tag">Student Reviews</div>
+    <h2 class="section-title">What Our <span>Students Say</span></h2>
+    <p class="section-sub">Hear directly from students whose lives have been changed by S.A.I.L.S.</p>
+  </div>
+  <div class="test-grid">
+    <div class="test-card reveal"><div class="test-quote">"</div><div class="test-stars">★★★★★</div><p class="test-text">S.A.I.L.S changed my life completely. I got a band score of 8.0 in IELTS thanks to exceptional training and personalized attention. The weekly mock tests really prepared me.</p><div class="test-author"><div class="test-avatar">A</div><div><div class="test-name">Ahmed Raza</div><div class="test-role">IELTS — Band 8.0</div></div></div></div>
+    <div class="test-card reveal"><div class="test-quote">"</div><div class="test-stars">★★★★★</div><p class="test-text">The IELTS preparation at S.A.I.L.S is truly world-class. Sir Shahzad's speaking sessions were incredibly helpful. I achieved 7.5 and am now pursuing my Masters abroad.</p><div class="test-author"><div class="test-avatar">F</div><div><div class="test-name">Fatima Noor</div><div class="test-role">IELTS — Band 7.5</div></div></div></div>
+    <div class="test-card reveal"><div class="test-quote">"</div><div class="test-stars">★★★★★</div><p class="test-text">I enrolled in E-Commerce with zero knowledge and now earn over PKR 2 lakh per month. The practical guidance on Daraz and Amazon was excellent and very actionable.</p><div class="test-author"><div class="test-avatar">H</div><div><div class="test-name">Hina Malik</div><div class="test-role">E-Commerce Graduate</div></div></div></div>
+    <div class="test-card reveal"><div class="test-quote">"</div><div class="test-stars">★★★★★</div><p class="test-text">The English Language course boosted my confidence beyond measure. I can now give presentations and attend interviews without hesitation. Highly recommend S.A.I.L.S!</p><div class="test-author"><div class="test-avatar">Z</div><div><div class="test-name">Zaid Khan</div><div class="test-role">English Language Graduate</div></div></div></div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="section-center reveal">
+    <div class="section-tag">The Organization</div>
+    <h2 class="section-title">Our <span>Leadership Team</span></h2>
+    <p class="section-sub">Experienced leaders guiding S.A.I.L.S Peshawar towards excellence.</p>
+  </div>
+  <div class="leader-grid">
+    <div class="leader-card reveal"><div class="leader-top"><div class="leader-icon">🎓</div><div class="leader-role-tag">Chairman & CEO</div><div class="leader-name">Dr. Muhammad Shafi Afridi</div></div><div class="leader-body"><div class="leader-divider"></div><p class="leader-bio">Dr. Muhammad Shafi Afridi is an experienced academic and administrator with over three decades in education, currently serving as an Assistant Professor at the Area Study Centre at the University of Peshawar. His key positions include Chairman of BISE Peshawar (2011–2017), Principal of a Postgraduate College, Secretary of the IBCC, and CEO of the Peshawar Education Board. He has authored 16 research articles and has international experience in Afghanistan, China, and the UK.</p></div></div>
+    <div class="leader-card reveal"><div class="leader-top"><div class="leader-icon">🏫</div><div class="leader-role-tag">Co-Chairman</div><div class="leader-name">Mr. Arif Gohar Salarzai</div></div><div class="leader-body"><div class="leader-divider"></div><p class="leader-bio">Aarif Gohar Salarzai is an experienced educator and Pro-Principal at Frontier Children's Academy. He holds a Bachelor's and Master's degree in Education from the University of Peshawar and a Master's in English Studies from the University of Sunderland. He is dedicated to enhancing education through workshops, seminars, and published works.</p></div></div>
+    <div class="leader-card reveal"><div class="leader-top"><div class="leader-icon">📚</div><div class="leader-role-tag">Lead Instructor</div><div class="leader-name">Sir Shahzad Dilshad</div></div><div class="leader-body"><div class="leader-divider"></div><p class="leader-bio">Sir Shahzad Dilshad is a lecturer in English at Edwardes College Peshawar, bringing over 15 years of experience in teaching English. He has excelled in preparing students for IELTS, consistently helping them achieve top band scores. He also coaches CSS and PMS students in English.</p></div></div>
+  </div>
+</section>
+
+<section id="about-section">
+  <div id="about-wrap">
+    <div class="about-visual reveal-left">
+      <div class="about-card">
+        <div class="about-card-title">Why S.A.I.L.S Peshawar?</div>
+        <p>We are a dedicated institution in the heart of Peshawar, committed to empowering students with skills that matter. Attend on campus or join us online from anywhere.</p>
+        <div class="about-badges">
+          <span class="about-badge">✅ Certified Instructors</span>
+          <span class="about-badge">📍 FGA, Near BRT Station, opposite Police Colony, Nasir Bagh Road Peshawar, Peshawar.</span>
+          <span class="about-badge">💻 Online Available</span>
+          <span class="about-badge">🏆 Proven Results</span>
+        </div>
+      </div>
+      <div class="about-float"><div class="about-float-num">95%</div><div class="about-float-label">Student<br>Success Rate</div></div>
+    </div>
+    <div class="about-content reveal-right">
+      <div class="section-tag">About Us</div>
+      <h2 class="section-title">Building Careers, <span>One Student</span> at a Time</h2>
+      <p class="section-sub">S.A.I.L.S was founded with a single mission — to provide quality, affordable education that creates real opportunities for the youth of Peshawar and beyond.</p>
+      <ul class="about-points">
+        <li class="about-point"><div class="point-icon">👨‍🏫</div><div><div class="point-title">Expert Faculty</div><div class="point-desc">Industry professionals and academic experts with years of hands-on experience.</div></div></li>
+        <li class="about-point"><div class="point-icon">🏫</div><div><div class="point-title">On-Campus & Online</div><div class="point-desc">Attend classes at our Peshawar campus or join live online sessions from anywhere in Pakistan.</div></div></li>
+        <li class="about-point"><div class="point-icon">🤝</div><div><div class="point-title">Student-First Approach</div><div class="point-desc">Small batch sizes ensure personalized attention and maximum learning outcomes for every student.</div></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="faq-wrapper">
+    <div class="section-center reveal">
+      <div class="section-tag">Common Questions</div>
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+      <p class="section-sub">Everything you need to know before enrolling.</p>
+    </div>
+    <div class="faq-item reveal"><div class="faq-q" onclick="toggleFaq(this)">How do I enroll in a course? <span class="faq-arrow">▼</span></div><div class="faq-a">Simply fill out the enrollment form on this page or visit our academy in Peshawar. You can also WhatsApp us at +92 336 9458940.</div></div>
+    <div class="faq-item reveal"><div class="faq-q" onclick="toggleFaq(this)">Are courses available online? <span class="faq-arrow">▼</span></div><div class="faq-a">Yes! All courses are available both on-campus at our Peshawar academy and online via live sessions. You can choose whichever mode suits you best.</div></div>
+    <div class="faq-item reveal"><div class="faq-q" onclick="toggleFaq(this)">What are the batch timings? <span class="faq-arrow">▼</span></div><div class="faq-a">We offer morning (8am–11am), afternoon (12pm–3pm), and evening (4pm–7pm) batches Monday to Saturday, both on-campus and online.</div></div>
+    <div class="faq-item reveal"><div class="faq-q" onclick="toggleFaq(this)">Is there a free trial class? <span class="faq-arrow">▼</span></div><div class="faq-a">Yes! We offer a free trial class for all courses — on-campus or online. Contact us to schedule yours before committing.</div></div>
+    <div class="faq-item reveal"><div class="faq-q" onclick="toggleFaq(this)">What is the batch size? <span class="faq-arrow">▼</span></div><div class="faq-a">We keep a maximum of 15 students per batch to ensure personalized attention — a key reason for our high success rate.</div></div>
+    <div class="faq-item reveal"><div class="faq-q" onclick="toggleFaq(this)">Are course materials included? <span class="faq-arrow">▼</span></div><div class="faq-a">Yes. All study materials, practice papers, and handouts are included. Online students receive digital materials. No hidden costs.</div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-wrapper">
+    <div class="contact-info reveal-left">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Enroll or <span>Contact Us</span></h2>
+      <p class="section-sub">Ready to start your journey? Reach us directly or fill the form.</p>
+      <div class="contact-details">
+        <div class="contact-item"><div class="contact-icon">📍</div><div><div class="contact-item-label">Location</div><div class="contact-item-val">FGA, Near BRT Station, opposite Police Colony, Nasir Bagh Road Peshawar, Peshawar.</div></div></div>
+        <div class="contact-item"><div class="contact-icon">📞</div><div><div class="contact-item-label">Phone / WhatsApp</div><div class="contact-item-val">+92 336 9458940</div></div></div>
+        <div class="contact-item"><div class="contact-icon">📧</div><div><div class="contact-item-label">Email</div><div class="contact-item-val">msafridi9@yahoo.com</div></div></div>
+        <div class="contact-item"><div class="contact-icon">🕐</div><div><div class="contact-item-label">Office Hours</div><div class="contact-item-val">Mon – Sat: 9:00 AM – 7:00 PM</div></div></div>
+      </div>
+      <div class="map-embed">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3307.2880465215053!2d71.45876277542378!3d34.01081647317264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d911b895c5e30b%3A0x9d6d9810d209bb71!2sFrontier%20Gohar&#39;s%20Academy!5e0!3m2!1sen!2s!4v1774615967837!5m2!1sen!2s" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+    <div class="enrollment-form reveal-right">
+      <div class="form-title">Admission Enrollment Form</div>
+      <div class="form-subtitle">Fill in your details and we'll contact you within 24 hours.</div>
+      <div class="form-row">
+        <div class="form-group"><label>First Name *</label><input type="text" id="fname" placeholder="e.g. Ahmed"></div>
+        <div class="form-group"><label>Last Name</label><input type="text" id="lname" placeholder="e.g. Khan"></div>
+      </div>
+      <div class="form-group"><label>Email Address *</label><input type="email" id="email" placeholder="you@example.com"></div>
+      <div class="form-group"><label>Phone Number</label><input type="tel" id="phone" placeholder="+92 3XX XXXXXXX"></div>
+      <div class="form-group"><label>Select Course *</label>
+        <select id="course">
+          <option value="">-- Choose a Course --</option>
+          <option>IELTS Preparation</option>
+          <option>CSS Exam Preparation</option>
+          <option>English Language Course</option>
+          <option>E-Commerce Course</option>
+          <option>Spoken English</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Preferred Mode</label>
+        <select id="mode">
+          <option value="">-- On-Campus or Online? --</option>
+          <option>On-Campus (Peshawar)</option>
+          <option>Online</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Message (Optional)</label><textarea id="message" placeholder="Any questions or special requirements?"></textarea></div>
+      <button class="btn-submit" id="submitBtn" onclick="submitForm()">Submit Enrollment Request</button>
+      <div class="success-msg" id="successMsg">✅ Thank you! Redirecting you to WhatsApp to complete your enrollment...</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand">
+        <img class="footer-logo" src="data:image/jpeg;base64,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" alt="S.A.I.L.S Logo">
+        <div class="footer-brand-name">S.A.I.L.S<small>Excellence | Growth | Vision</small></div>
+      </div>
+      <p class="footer-brand-desc">A premier academy in Peshawar offering on-campus and online courses to transform careers through quality education and professional training.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#team">Leadership</a></li>
+        <li><a href="#about-section">About Us</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Our Courses</div>
+      <ul class="footer-links">
+        <li><a href="#courses">IELTS Preparation</a></li>
+        <li><a href="#courses">CSS Exam Prep</a></li>
+        <li><a href="#courses">English Language</a></li>
+        <li><a href="#courses">E-Commerce</a></li>
+        <li><a href="#courses">Spoken English</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="copy-year">2025</span> S.A.I.L.S Peshawar. All rights reserved.</span>
+    <span>msafridi9@yahoo.com</span>
+  </div>
+</footer>
+
+<a class="wa-btn" href="https://wa.me/923369458940" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <span class="wa-tooltip">Chat on WhatsApp</span>
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// ── ALL JAVASCRIPT ──
+
+// 1. Copyright year
+document.getElementById('copy-year').textContent = new Date().getFullYear();
+
+// 2. Loader - hide on DOMContentLoaded
+document.addEventListener('DOMContentLoaded', function() {
+  var loader = document.getElementById('loader');
+  loader.style.opacity = '0';
+  loader.style.pointerEvents = 'none';
+  setTimeout(function() { loader.style.display = 'none'; }, 400);
+});
+
+// 3. Scroll reveal - runs immediately and works everywhere
+function showAllReveals() {
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function(el) {
+    el.classList.add('visible');
+  });
+}
+
+// Use IntersectionObserver if available, else show all immediately
+if ('IntersectionObserver' in window) {
+  var revealObs = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.05 });
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function(el) {
+    revealObs.observe(el);
+  });
+  // Safety fallback: show everything after 1 second regardless
+  setTimeout(showAllReveals, 1000);
+} else {
+  showAllReveals();
+}
+
+// 4. Counter animation for hero stats
+var countersRun = false;
+function runCounters() {
+  if (countersRun) return;
+  countersRun = true;
+  var counters = [
+    { id: 'stat1', target: 500, suffix: '+' },
+    { id: 'stat2', target: 10,  suffix: '+' },
+    { id: 'stat3', target: 95,  suffix: '%' }
+  ];
+  counters.forEach(function(c) {
+    var el = document.getElementById(c.id);
+    if (!el) return;
+    var count = 0;
+    var steps = 50;
+    var inc = c.target / steps;
+    var timer = setInterval(function() {
+      count += inc;
+      if (count >= c.target) { count = c.target; clearInterval(timer); }
+      el.textContent = Math.floor(count) + c.suffix;
+    }, 30);
+  });
+}
+// Run counters on page load
+window.addEventListener('load', runCounters);
+// Also run after short delay as fallback
+setTimeout(runCounters, 800);
+
+// 5. Scroll events
+window.addEventListener('scroll', function() {
+  var s = document.documentElement.scrollTop;
+  var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  // Progress bar
+  document.getElementById('progress-bar').style.width = (s / h * 100) + '%';
+  // Back to top
+  document.getElementById('back-top').classList.toggle('visible', s > 400);
+  // Sticky bar
+  document.getElementById('sticky-bar').classList.toggle('visible', s > 500);
+  // Active nav
+  var current = '';
+  document.querySelectorAll('section[id]').forEach(function(sec) {
+    if (s >= sec.offsetTop - 120) current = sec.id;
+  });
+  document.querySelectorAll('.nav-links a').forEach(function(a) {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+  });
+}, { passive: true });
+
+// 6. Hamburger menu
+function toggleMenu() {
+  document.getElementById('hamburger').classList.toggle('open');
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMenu() {
+  document.getElementById('hamburger').classList.remove('open');
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+document.addEventListener('click', function(e) {
+  var menu = document.getElementById('mobileMenu');
+  var ham = document.getElementById('hamburger');
+  if (menu.classList.contains('open') && !menu.contains(e.target) && !ham.contains(e.target)) {
+    closeMenu();
+  }
+});
+
+// 7. Typing animation
+var line1 = 'Unlock Your', line2 = 'Full Potential With Expert Guidance';
+var i = 0, j = 0, phase = 1;
+var el1 = document.getElementById('typed-line');
+var el2 = document.getElementById('typed-sub');
+function type() {
+  if (phase === 1) {
+    if (i < line1.length) { el1.textContent = line1.slice(0, ++i); setTimeout(type, 85); }
+    else { phase = 2; setTimeout(type, 250); }
+  } else {
+    if (j < line2.length) { el2.textContent = line2.slice(0, ++j); setTimeout(type, 50); }
+  }
+}
+setTimeout(type, 500);
+
+// 8. FAQ accordion
+function toggleFaq(el) { el.parentElement.classList.toggle('open'); }
+
+// 9. Form submission with WhatsApp redirect
+function submitForm() {
+  var fname = document.getElementById('fname').value.trim();
+  var lname = document.getElementById('lname').value.trim();
+  var email = document.getElementById('email').value.trim();
+  var phone = document.getElementById('phone').value.trim();
+  var course = document.getElementById('course').value;
+  var mode = document.getElementById('mode').value;
+  var msg = document.getElementById('message').value.trim();
+  if (!fname) { alert('Please enter your first name.'); return; }
+  if (!email || email.indexOf('@') < 0) { alert('Please enter a valid email address.'); return; }
+  if (!course) { alert('Please select a course.'); return; }
+  var btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  document.getElementById('successMsg').style.display = 'block';
+  var fullName = fname + (lname ? ' ' + lname : '');
+  var waMsg = 'Assalam o Alaikum! I would like to enroll at S.A.I.L.S Peshawar.%0A%0A';
+  waMsg += '*Name:* ' + encodeURIComponent(fullName) + '%0A';
+  waMsg += '*Course:* ' + encodeURIComponent(course) + '%0A';
+  if (mode) waMsg += '*Mode:* ' + encodeURIComponent(mode) + '%0A';
+  if (phone) waMsg += '*Phone:* ' + encodeURIComponent(phone) + '%0A';
+  waMsg += '*Email:* ' + encodeURIComponent(email);
+  if (msg) waMsg += '%0A*Message:* ' + encodeURIComponent(msg);
+  setTimeout(function() {
+    btn.textContent = 'Submitted ✓';
+    btn.style.background = '#2ecc71';
+    window.open('https://wa.me/923369458940?text=' + waMsg, '_blank');
+  }, 800);
+}
+
+// 10. Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    var target = document.querySelector(a.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+</script>
+</body>
+</html>
